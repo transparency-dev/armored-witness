@@ -1,5 +1,10 @@
 # ArmoredWitness
 
+> [!CAUTION]
+> **This repository is sunsetting and will be archived in early 2027.** It is no longer actively maintained and must not be used for new deployments.
+>
+> Active cross-ecosystem witnessing has moved to the community-run **[Witness Network](https://witness-network.org/)** (configs at [transparency-dev/witness-network](https://github.com/transparency-dev/witness-network)). For C2SP `tlog-witness` software and OmniWitness, see **[transparency-dev/witness](https://github.com/transparency-dev/witness)**.
+
 The ArmoredWitness project is intended to kick-start a cross-ecosystem witness network, providing split-view attack prevention to a growing set of transparency-enabled ecosystems.
 
 ## Background
